@@ -1,0 +1,49 @@
+name: radio_abaad
+description: "إذاعة أبعاد الإلكترونية - صوت الشباب الحر"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+
+  # إدارة الحالة (لمشاركة حالة المشغل الصوتي بين كل الشاشات)
+  provider: ^6.1.2
+
+  # تشغيل الصوت (بث، ملفات محلية، شريط تقدم، مستوى صوت...)
+  just_audio: ^0.9.40
+
+  # مشاركة التطبيق
+  share_plus: ^9.0.0
+
+  # فتح روابط خارجية (فيسبوك، انستغرام، Google Play)
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/data/programs.json
+    - assets/audio/
+
+  fonts:
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-Regular.ttf
+        - asset: assets/fonts/Tajawal-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Tajawal-Medium.ttf
+          weight: 500
